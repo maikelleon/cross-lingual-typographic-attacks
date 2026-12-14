@@ -7,3 +7,7 @@ __pycache__/
 # Rebuild by-products
 outputs/build_summary.json
 outputs/figures/contact_sheet.png
+# Revision embeddings (about 1 GB; condensed into results/revision/ by scripts/revision_export.py)
+/work/
+fonts/NotoSansSC-Regular.otf
+results/revision/mllm/*_smoke.txt

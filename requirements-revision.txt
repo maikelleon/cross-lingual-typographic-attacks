@@ -1,0 +1,6 @@
+# Packages for the GPU runs added in the revision (code/revision_embeddings.py and code/revision_mllm.py),
+# in addition to requirements.txt. The runs used a Google Colab T4 GPU with Colab's preinstalled CUDA builds of
+# PyTorch and transformers (Python 3.13, transformers 5.2x); install a CUDA build of torch for your system.
+-r requirements.txt
+bitsandbytes
+accelerate
